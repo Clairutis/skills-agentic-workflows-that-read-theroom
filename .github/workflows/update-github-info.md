@@ -20,6 +20,7 @@ safe-outputs:
 engine:
   id: copilot
   copilot-sdk: true
+  model: auto
 ---
 
 # Update Mona's GitHub Info website
